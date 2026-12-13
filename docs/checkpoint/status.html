@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>InboxSumm status, 14 Dec 2026</title>
+<style>
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1920px; height: 1080px; display: grid; grid-template-columns: 600px 1fr; font-family: 'Segoe UI', Arial, sans-serif; color: #14213D; background: #F7F5F0; -webkit-print-color-adjust: exact; overflow: hidden; }
+.side { background: #14213D; color: #C9D3E6; padding: 88px 64px 72px; display: flex; flex-direction: column; }
+h1 { font-size: 80px; color: #F2B48A; line-height: 1.1; }
+.tag { font-size: 32px; color: #F7F5F0; margin-top: 16px; }
+.num { font-size: 104px; font-weight: 700; color: #F7F5F0; line-height: 1; margin-top: 64px; }
+.side p.s { font-size: 27px; line-height: 1.4; margin-top: 12px; }
+.who { margin-top: auto; font-size: 24px; }
+.main { padding: 80px 96px 64px 80px; display: flex; flex-direction: column; justify-content: space-between; }
+h2 { font-size: 38px; margin-bottom: 16px; }
+table { border-collapse: collapse; width: 100%; font-size: 28px; }
+td { padding: 13px 12px 13px 0; border-top: 2px solid #DDD8CC; vertical-align: top; }
+td:first-child { width: 190px; font-weight: 700; }
+td:nth-child(2) { width: 490px; }
+.ok { color: #1E7145; font-weight: 600; } .part { color: #A8480F; font-weight: 600; } .no { color: #4A5568; font-weight: 600; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.two p { font-size: 27px; line-height: 1.42; color: #39445A; }
+</style></head><body>
+<div class="side">
+<h1>InboxSumm</h1>
+<p class="tag">Delivery notes from email, straight into SQL</p>
+<p class="num">461 / 463</p>
+<p class="s">fields correct on 30 unseen generated notes</p>
+<p class="num">0</p>
+<p class="s">notes accepted with a wrong value. Both errors went to the review list.</p>
+<p class="who">Aljaž Farkaš · Project status, 14 Dec 2026</p>
+</div>
+<div class="main">
+<div><h2>Against the pitch</h2>
+<table>
+<tr><td>23 Nov</td><td>DB schema, 30 test notes</td><td class="ok">Done, later than planned</td></tr>
+<tr><td>13 Dec</td><td>Email → DB pipeline</td><td class="part">Works from email files, live mailbox missing</td></tr>
+<tr><td>21 Dec</td><td>Line items</td><td class="ok">Done early</td></tr>
+<tr><td>21 Dec</td><td>Review list, Excel export</td><td class="part">List works, export not started</td></tr>
+<tr><td>11 Jan</td><td>50 notes, report, demo</td><td class="no">Not started</td></tr>
+</table></div>
+<div class="two">
+<div><h2>What I learned</h2><p>The first prompt got the note number right on 16 of 29 notes. Describing where it stands raised that to 28. Plain code, not the model, decides what is accepted.</p></div>
+<div><h2>What changed</h2><p>The pitch said pi and Qwen 3.6 on dingo. So far Claude Code (Opus 5.5) wrote the code, and qwen3:8b reads the notes locally in Ollama.</p></div>
+</div>
+<div><h2>Next, by 21 Dec</h2><p style="font-size:28px;line-height:1.4;color:#39445A">Read a test mailbox over IMAP, export to Excel, and test on layouts the prompt has not seen.</p></div>
+</div>
+</body></html>
