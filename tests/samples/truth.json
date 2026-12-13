@@ -1,0 +1,902 @@
+{
+ "01_gradbinec.eml/01_gradbinec.pdf": {
+  "stevilka": "DOB-2026-427",
+  "datum": "2026-10-16",
+  "dobavitelj": "Izmišljeni Gradbinec d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Vijak M8x40",
+    "kolicina": 51.0,
+    "enota": "kos",
+    "cena": 51.7
+   },
+   {
+    "artikel": "Gradbena folija",
+    "kolicina": 67.5,
+    "enota": "m2",
+    "cena": 69.98
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "02_pekarna.eml/02_pekarna.pdf": {
+  "stevilka": "1041/26",
+  "datum": "2026-11-26",
+  "dobavitelj": "Testna Pekarna Žitko s.p.",
+  "postavke": [
+   {
+    "artikel": "Beli kruh 1 kg",
+    "kolicina": 44.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Maslo 82 %",
+    "kolicina": 25.5,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Kvas sveži",
+    "kolicina": 32.1,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Pšenična moka T500",
+    "kolicina": 28.1,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "03_elektronika.eml/03_elektronika.pdf": {
+  "stevilka": "26-93586",
+  "datum": "2026-11-18",
+  "dobavitelj": "Vzorčna Elektronika d.d.",
+  "postavke": [
+   {
+    "artikel": "Kabel HDMI 2 m",
+    "kolicina": 10.0,
+    "enota": "kos",
+    "cena": 78.93
+   },
+   {
+    "artikel": "Žica za povezave",
+    "kolicina": 56.5,
+    "enota": "m",
+    "cena": 52.14
+   },
+   {
+    "artikel": "Napajalnik 12 V 5 A",
+    "kolicina": 2.0,
+    "enota": "kos",
+    "cena": 76.36
+   },
+   {
+    "artikel": "Razdelilnik 6x",
+    "kolicina": 24.0,
+    "enota": "kos",
+    "cena": 32.97
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "04_paper.eml/04_paper.pdf": {
+  "stevilka": "DN546109",
+  "datum": "2026-11-21",
+  "dobavitelj": "Sample Paper Supplies Ltd.",
+  "postavke": [
+   {
+    "artikel": "Toner TN-210",
+    "kolicina": 37.0,
+    "enota": "pcs",
+    "cena": 20.52
+   },
+   {
+    "artikel": "Folder blue",
+    "kolicina": 9.0,
+    "enota": "pcs",
+    "cena": 73.7
+   },
+   {
+    "artikel": "Envelopes C5",
+    "kolicina": 46.0,
+    "enota": "pack",
+    "cena": 47.28
+   },
+   {
+    "artikel": "Label roll 50x30",
+    "kolicina": 43.0,
+    "enota": "roll",
+    "cena": 9.59
+   },
+   {
+    "artikel": "Copy paper A4 80 g",
+    "kolicina": 40.0,
+    "enota": "box",
+    "cena": 38.88
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "05_sadje.eml/05_sadje.pdf": {
+  "stevilka": "S567-10",
+  "datum": "2026-10-30",
+  "dobavitelj": "Namišljeno Sadje Čebašek d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Zaboj lesen",
+    "kolicina": 36.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Češnje",
+    "kolicina": 64.1,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Sok jabolčni 1 l",
+    "kolicina": 33.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Hruške Viljamovka",
+    "kolicina": 56.0,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Jabolka Idared",
+    "kolicina": 64.5,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "06_gradbinec.eml/06_gradbinec.pdf": {
+  "stevilka": "DOB-2026-401",
+  "datum": "2026-10-26",
+  "dobavitelj": "Izmišljeni Gradbinec d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Opečni zidak 29x19",
+    "kolicina": 45.0,
+    "enota": "kos",
+    "cena": 43.91
+   },
+   {
+    "artikel": "Gradbena folija",
+    "kolicina": 41.1,
+    "enota": "m2",
+    "cena": 74.43
+   },
+   {
+    "artikel": "Vijak M8x40",
+    "kolicina": 52.0,
+    "enota": "kos",
+    "cena": 39.31
+   },
+   {
+    "artikel": "Cement 25 kg",
+    "kolicina": 43.0,
+    "enota": "vreča",
+    "cena": 81.69
+   },
+   {
+    "artikel": "Mivka 0-4 mm",
+    "kolicina": 66.6,
+    "enota": "t",
+    "cena": 28.77
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "07_pekarna.eml/07_pekarna.pdf": {
+  "stevilka": "8420/26",
+  "datum": "2026-12-05",
+  "dobavitelj": "Testna Pekarna Žitko s.p.",
+  "postavke": [
+   {
+    "artikel": "Beli kruh 1 kg",
+    "kolicina": 13.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Žemlja",
+    "kolicina": 48.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Pšenična moka T500",
+    "kolicina": 68.6,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Maslo 82 %",
+    "kolicina": 12.1,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Kvas sveži",
+    "kolicina": 73.4,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "08_elektronika.eml/08_elektronika.pdf": {
+  "stevilka": "26-20887",
+  "datum": "2026-11-27",
+  "dobavitelj": "Vzorčna Elektronika d.d.",
+  "postavke": [
+   {
+    "artikel": "Napajalnik 12 V 5 A",
+    "kolicina": 3.0,
+    "enota": "kos",
+    "cena": 67.77
+   },
+   {
+    "artikel": "Kabel HDMI 2 m",
+    "kolicina": 18.0,
+    "enota": "kos",
+    "cena": 60.3
+   },
+   {
+    "artikel": "Žica za povezave",
+    "kolicina": 51.0,
+    "enota": "m",
+    "cena": 14.27
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "09_paper.eml/09_paper.pdf": {
+  "stevilka": "DN333756",
+  "datum": "2026-12-02",
+  "dobavitelj": "Sample Paper Supplies Ltd.",
+  "postavke": [
+   {
+    "artikel": "Label roll 50x30",
+    "kolicina": 27.0,
+    "enota": "roll",
+    "cena": 60.3
+   },
+   {
+    "artikel": "Folder blue",
+    "kolicina": 9.0,
+    "enota": "pcs",
+    "cena": 70.6
+   },
+   {
+    "artikel": "Copy paper A4 80 g",
+    "kolicina": 59.0,
+    "enota": "box",
+    "cena": 52.91
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "10_sadje.eml/10_sadje.pdf": {
+  "stevilka": "S301-11",
+  "datum": "2026-11-19",
+  "dobavitelj": "Namišljeno Sadje Čebašek d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Jabolka Idared",
+    "kolicina": 66.8,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Zaboj lesen",
+    "kolicina": 42.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Hruške Viljamovka",
+    "kolicina": 28.6,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Sok jabolčni 1 l",
+    "kolicina": 50.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Češnje",
+    "kolicina": 75.6,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "11_gradbinec.eml/11_gradbinec.pdf": {
+  "stevilka": null,
+  "datum": "2026-11-30",
+  "dobavitelj": "Izmišljeni Gradbinec d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Gradbena folija",
+    "kolicina": 50.1,
+    "enota": "m2",
+    "cena": 41.51
+   },
+   {
+    "artikel": "Vijak M8x40",
+    "kolicina": 15.0,
+    "enota": "kos",
+    "cena": 61.19
+   },
+   {
+    "artikel": "Cement 25 kg",
+    "kolicina": 5.0,
+    "enota": "vreča",
+    "cena": 49.44
+   },
+   {
+    "artikel": "Mivka 0-4 mm",
+    "kolicina": 3.2,
+    "enota": "t",
+    "cena": 58.39
+   },
+   {
+    "artikel": "Opečni zidak 29x19",
+    "kolicina": 12.0,
+    "enota": "kos",
+    "cena": 4.45
+   }
+  ],
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "12_pekarna.eml/12_pekarna.pdf": {
+  "stevilka": "4088/26",
+  "datum": "2026-10-07",
+  "dobavitelj": "Testna Pekarna Žitko s.p.",
+  "postavke": [
+   {
+    "artikel": "Pšenična moka T500",
+    "kolicina": 62.9,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Kvas sveži",
+    "kolicina": 41.6,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "13_elektronika.eml/13_elektronika.pdf": {
+  "stevilka": "26-65752",
+  "datum": "2026-10-24",
+  "dobavitelj": "Vzorčna Elektronika d.d.",
+  "postavke": [
+   {
+    "artikel": "Razdelilnik 6x",
+    "kolicina": 12.0,
+    "enota": "kos",
+    "cena": 31.23
+   },
+   {
+    "artikel": "Žica za povezave",
+    "kolicina": 21.4,
+    "enota": "m",
+    "cena": 44.99
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "14_paper.eml/14_paper.pdf": {
+  "stevilka": "DN605468",
+  "datum": "2026-11-29",
+  "dobavitelj": "Sample Paper Supplies Ltd.",
+  "postavke": [
+   {
+    "artikel": "Label roll 50x30",
+    "kolicina": 53.0,
+    "enota": "roll",
+    "cena": 8.87
+   },
+   {
+    "artikel": "Folder blue",
+    "kolicina": 14.0,
+    "enota": "pcs",
+    "cena": 21.13
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "15_sadje.eml/15_sadje.pdf": {
+  "stevilka": "S127-11",
+  "datum": "2026-11-12",
+  "dobavitelj": "Namišljeno Sadje Čebašek d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Hruške Viljamovka",
+    "kolicina": 9.2,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Češnje",
+    "kolicina": 57.4,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Sok jabolčni 1 l",
+    "kolicina": 36.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Jabolka Idared",
+    "kolicina": 60.2,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "16_gradbinec.eml/16_gradbinec.pdf": {
+  "stevilka": "DOB-2026-676",
+  "datum": "2026-11-07",
+  "dobavitelj": "Izmišljeni Gradbinec d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Mivka 0-4 mm",
+    "kolicina": 76.4,
+    "enota": "t",
+    "cena": 15.75
+   },
+   {
+    "artikel": "Cement 25 kg",
+    "kolicina": 44.0,
+    "enota": "vreča",
+    "cena": 5.81
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "17_pekarna.eml/17_pekarna.pdf": {
+  "stevilka": "2741/26",
+  "datum": "2026-10-24",
+  "dobavitelj": "Testna Pekarna Žitko s.p.",
+  "postavke": [
+   {
+    "artikel": "Žemlja",
+    "kolicina": 11.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kvas sveži",
+    "kolicina": 21.2,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "18_elektronika.eml/18_elektronika.pdf": {
+  "stevilka": "26-64333",
+  "datum": "2026-11-22",
+  "dobavitelj": "Vzorčna Elektronika d.d.",
+  "postavke": [
+   {
+    "artikel": "Napajalnik 12 V 5 A",
+    "kolicina": 20.0,
+    "enota": "kos",
+    "cena": 11.42
+   },
+   {
+    "artikel": "Kabel HDMI 2 m",
+    "kolicina": 44.0,
+    "enota": "kos",
+    "cena": 50.68
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "19_paper.eml/19_paper.pdf": {
+  "stevilka": "DN431416",
+  "datum": "2026-11-28",
+  "dobavitelj": "Sample Paper Supplies Ltd.",
+  "postavke": [
+   {
+    "artikel": "Label roll 50x30",
+    "kolicina": 44.0,
+    "enota": "roll",
+    "cena": 79.1
+   },
+   {
+    "artikel": "Toner TN-210",
+    "kolicina": 44.0,
+    "enota": "pcs",
+    "cena": 33.92
+   },
+   {
+    "artikel": "Envelopes C5",
+    "kolicina": 33.0,
+    "enota": "pack",
+    "cena": 61.45
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "20_sadje.eml/20_sadje.pdf": {
+  "stevilka": "S832-11",
+  "datum": "2026-11-07",
+  "dobavitelj": "Namišljeno Sadje Čebašek d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Jabolka Idared",
+    "kolicina": 58.3,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Češnje",
+    "kolicina": 61.6,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Sok jabolčni 1 l",
+    "kolicina": 59.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Hruške Viljamovka",
+    "kolicina": 10.2,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Zaboj lesen",
+    "kolicina": 50.0,
+    "enota": "kos",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "21_gradbinec.eml/21_gradbinec.pdf": {
+  "stevilka": "DOB-2026-655",
+  "datum": "2026-10-03",
+  "dobavitelj": "Izmišljeni Gradbinec d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Vijak M8x40",
+    "kolicina": 8.0,
+    "enota": "kos",
+    "cena": 3.74
+   },
+   {
+    "artikel": "Cement 25 kg",
+    "kolicina": 34.0,
+    "enota": "vreča",
+    "cena": 32.12
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "22_pekarna.eml/22_pekarna.pdf": {
+  "stevilka": "3069/26",
+  "datum": null,
+  "dobavitelj": "Testna Pekarna Žitko s.p.",
+  "postavke": [
+   {
+    "artikel": "Pšenična moka T500",
+    "kolicina": 15.1,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Maslo 82 %",
+    "kolicina": 2.8,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Žemlja",
+    "kolicina": 46.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Beli kruh 1 kg",
+    "kolicina": 35.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kvas sveži",
+    "kolicina": 54.9,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "23_elektronika.eml/23_elektronika.pdf": {
+  "stevilka": "26-12175",
+  "datum": "2026-10-19",
+  "dobavitelj": "Vzorčna Elektronika d.d.",
+  "postavke": [
+   {
+    "artikel": "Razdelilnik 6x",
+    "kolicina": 54.0,
+    "enota": "kos",
+    "cena": 16.47
+   },
+   {
+    "artikel": "Žica za povezave",
+    "kolicina": 3.5,
+    "enota": "m",
+    "cena": 78.0
+   },
+   {
+    "artikel": "Napajalnik 12 V 5 A",
+    "kolicina": 53.0,
+    "enota": "kos",
+    "cena": 46.46
+   },
+   {
+    "artikel": "Kabel HDMI 2 m",
+    "kolicina": 17.0,
+    "enota": "kos",
+    "cena": 30.93
+   },
+   {
+    "artikel": "Senzor temperature TX-3",
+    "kolicina": 34.0,
+    "enota": "kos",
+    "cena": 68.01
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "24_paper.eml/24_paper.pdf": {
+  "stevilka": "DN161128",
+  "datum": "2026-10-02",
+  "dobavitelj": "Sample Paper Supplies Ltd.",
+  "postavke": [
+   {
+    "artikel": "Toner TN-210",
+    "kolicina": 36.0,
+    "enota": "pcs",
+    "cena": 74.68
+   },
+   {
+    "artikel": "Folder blue",
+    "kolicina": 22.0,
+    "enota": "pcs",
+    "cena": 77.56
+   },
+   {
+    "artikel": "Copy paper A4 80 g",
+    "kolicina": 24.0,
+    "enota": "box",
+    "cena": 32.58
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "25_sadje.eml/25_sadje.pdf": {
+  "stevilka": "S743-11",
+  "datum": "2026-11-30",
+  "dobavitelj": "Namišljeno Sadje Čebašek d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Hruške Viljamovka",
+    "kolicina": 63.7,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Sok jabolčni 1 l",
+    "kolicina": 41.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Jabolka Idared",
+    "kolicina": 14.2,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Zaboj lesen",
+    "kolicina": 20.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Češnje",
+    "kolicina": 30.1,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "26_gradbinec.eml/26_gradbinec.pdf": {
+  "stevilka": "DOB-2026-118",
+  "datum": "2026-10-13",
+  "dobavitelj": "Izmišljeni Gradbinec d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Opečni zidak 29x19",
+    "kolicina": 35.0,
+    "enota": "kos",
+    "cena": 86.7
+   },
+   {
+    "artikel": "Cement 25 kg",
+    "kolicina": 34.0,
+    "enota": "vreča",
+    "cena": 73.16
+   },
+   {
+    "artikel": "Vijak M8x40",
+    "kolicina": 43.0,
+    "enota": "kos",
+    "cena": 14.56
+   },
+   {
+    "artikel": "Mivka 0-4 mm",
+    "kolicina": 40.9,
+    "enota": "t",
+    "cena": 8.06
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "27_pekarna.eml/27_pekarna.pdf": {
+  "stevilka": "1681/26",
+  "datum": "2026-11-03",
+  "dobavitelj": "Testna Pekarna Žitko s.p.",
+  "postavke": [
+   {
+    "artikel": "Pšenična moka T500",
+    "kolicina": 43.5,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Žemlja",
+    "kolicina": 23.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kvas sveži",
+    "kolicina": 11.2,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "28_elektronika.eml/28_elektronika.pdf": {
+  "stevilka": "26-65397",
+  "datum": "2026-10-02",
+  "dobavitelj": "Vzorčna Elektronika d.d.",
+  "postavke": [
+   {
+    "artikel": "Senzor temperature TX-3",
+    "kolicina": 21.0,
+    "enota": "kos",
+    "cena": 48.7
+   },
+   {
+    "artikel": "Kabel HDMI 2 m",
+    "kolicina": 11.0,
+    "enota": "kos",
+    "cena": 2.95
+   },
+   {
+    "artikel": "Razdelilnik 6x",
+    "kolicina": 8.0,
+    "enota": "kos",
+    "cena": 46.54
+   }
+  ],
+  "pricakovan_status": "pregled",
+  "ima_besedilo": false
+ },
+ "29_paper.eml/29_paper.pdf": {
+  "stevilka": "DN326693",
+  "datum": "2026-11-17",
+  "dobavitelj": "Sample Paper Supplies Ltd.",
+  "postavke": [
+   {
+    "artikel": "Label roll 50x30",
+    "kolicina": 7.0,
+    "enota": "roll",
+    "cena": 88.66
+   },
+   {
+    "artikel": "Envelopes C5",
+    "kolicina": 32.0,
+    "enota": "pack",
+    "cena": 10.02
+   },
+   {
+    "artikel": "Copy paper A4 80 g",
+    "kolicina": 54.0,
+    "enota": "box",
+    "cena": 65.51
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "30_sadje.eml/30_sadje.pdf": {
+  "stevilka": "S610-11",
+  "datum": "2026-11-08",
+  "dobavitelj": "Namišljeno Sadje Čebašek d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Zaboj lesen",
+    "kolicina": 54.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Hruške Viljamovka",
+    "kolicina": 29.0,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ }
+}
