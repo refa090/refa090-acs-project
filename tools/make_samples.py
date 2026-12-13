@@ -4,6 +4,7 @@ Every company, article and number is invented. The same seed gives the same note
 Run: python tools/make_samples.py
 """
 
+import argparse
 import io
 import json
 import random
@@ -163,11 +164,11 @@ def scanned(note):
     return buf.getvalue()
 
 
-def main():
+def main(out, seed):
     pdfmetrics.registerFont(TTFont("Arial", FONT_DIR / "arial.ttf"))
     pdfmetrics.registerFont(TTFont("ArialB", FONT_DIR / "arialbd.ttf"))
-    OUT.mkdir(parents=True, exist_ok=True)
-    rnd = random.Random(2026)
+    out.mkdir(parents=True, exist_ok=True)
+    rnd = random.Random(seed)
     truth = {}
     for i in range(30):
         s, note = make_note(i, rnd)
@@ -190,12 +191,16 @@ def main():
         msg.set_content("V priponki je dobavnica.\n")
         msg.add_attachment(pdf, maintype="application", subtype="pdf", filename=f"{name}.pdf")
         msg.set_boundary(f"=={name}==")  # fixed, so the files are reproducible
-        (OUT / f"{name}.eml").write_bytes(msg.as_bytes())
+        (out / f"{name}.eml").write_bytes(msg.as_bytes())
         truth[f"{name}.eml/{name}.pdf"] = {**note, "pricakovan_status": expected,
                                            "ima_besedilo": i != 27}
-    (OUT / "truth.json").write_text(json.dumps(truth, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(truth)} notes written to {OUT}")
+    (out / "truth.json").write_text(json.dumps(truth, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(truth)} notes written to {out}")
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--seed", type=int, default=2026)
+    a = ap.parse_args()
+    main(a.out, a.seed)

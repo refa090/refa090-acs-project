@@ -1,6 +1,6 @@
 """Compare a database made from tests/samples with the correct values.
 
-Run: python tools/evaluate.py data/inboxsumm.db
+Run: python tools/evaluate.py data/inboxsumm.db [truth.json]
 """
 
 import json
@@ -13,11 +13,11 @@ HEAD = ("stevilka", "datum", "dobavitelj")
 ITEM = ("artikel", "kolicina", "enota", "cena")
 
 
-def main(path):
+def main(path, truth_file=TRUTH):
     sys.stdout.reconfigure(encoding="utf-8")
     con = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
     con.row_factory = sqlite3.Row
-    truth = json.loads(TRUTH.read_text(encoding="utf-8"))
+    truth = json.loads(Path(truth_file).read_text(encoding="utf-8"))
     score = {f: [0, 0] for f in HEAD + ITEM}
     routed, wrong_ok, errors = 0, [], []
 
@@ -55,4 +55,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "data/inboxsumm.db")
+    main(*(sys.argv[1:] or ["data/inboxsumm.db"]))
