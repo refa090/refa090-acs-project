@@ -1,0 +1,10 @@
+# secrets and model provider configs (contain API keys)
+models.json
+.env
+*.key
+
+# local runtime data
+.venv/
+__pycache__/
+*.pyc
+data/
