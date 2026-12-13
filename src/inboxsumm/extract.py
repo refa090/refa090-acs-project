@@ -48,6 +48,7 @@ Return JSON with:
 - dobavitelj: company that issued the note, not the buyer or recipient
 - postavke: every table row, in order: artikel (full name), kolicina, enota, cena (price per unit, not the row amount)
 - skupaj: printed grand total
+- If the table has no price column, cena and skupaj are null, not 0.
 
 Slovenian notes write decimals with a comma: 1.234,50 means 1234.5.
 If a value is not printed, return null. Never guess."""

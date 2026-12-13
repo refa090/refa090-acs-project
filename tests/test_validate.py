@@ -36,6 +36,13 @@ class ValidateTest(unittest.TestCase):
     def test_order_number_is_not_the_note_number(self):
         self.assertIn("stevilka je številka naročila", self.broken(stevilka="N-5"))
 
+    def test_label_is_not_a_number(self):
+        self.assertIn("stevilka nima nobene števke", self.broken(stevilka="DOBAVNICA št."))
+
+    def test_order_heading_in_the_line_above_is_fine(self):
+        text = TEXT.replace("št. D-77", "").replace("Datum: ", "Št. dokumenta   Datum naročila\nD-77   1. 12. 2026\nDatum: ")
+        self.assertEqual(check(NOTE, text), [])
+
     def test_invented_date(self):
         self.assertIn("datum ni v besedilu", self.broken(datum="2026-03-12"))
 

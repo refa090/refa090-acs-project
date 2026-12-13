@@ -1,0 +1,11 @@
+stevilka      28/29    96.6 %
+datum         29/29   100.0 %
+dobavitelj    29/29   100.0 %
+artikel      102/102  100.0 %
+kolicina     102/102  100.0 %
+enota        102/102  100.0 %
+cena         102/102  100.0 %
+all fields   494/495   99.8 %
+status as expected: 30/30
+accepted with a wrong value: 0
+11_gradbinec.eml/11_gradbinec.pdf [pregled] stevilka: 'DOBAVNICA št.' != None

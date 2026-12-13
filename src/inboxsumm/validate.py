@@ -60,7 +60,11 @@ def check(note, text):
         if value and value not in flat:
             reasons.append(f"{field} ni v besedilu")
     number = _squash(note.get("stevilka") or "")
-    if number and re.search(r"(naročil\w*|order)[\s:.]*" + re.escape(number), flat):
+    if number and not re.search(r"\d", number):
+        reasons.append("stevilka nima nobene števke")
+    # Same line only: in a table the heading above a value belongs to another column.
+    order = re.compile(r"(naročil\w*|order)[\s:.]*" + re.escape(number) + r"(?!\w)")
+    if number and any(order.search(_squash(line)) for line in text.splitlines()):
         reasons.append("stevilka je številka naročila")
     if note.get("datum") and note["datum"] not in dates_in(text):
         reasons.append("datum ni v besedilu")
