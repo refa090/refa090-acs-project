@@ -1,0 +1,23 @@
+stevilka      16/29    55.2 %
+datum         29/29   100.0 %
+dobavitelj    29/29   100.0 %
+artikel      102/102  100.0 %
+kolicina     102/102  100.0 %
+enota        102/102  100.0 %
+cena         102/102  100.0 %
+all fields   482/495   97.4 %
+status as expected: 15/30
+accepted with a wrong value: 0
+02_pekarna.eml/02_pekarna.pdf [pregled] stevilka: None != '1041/26'
+03_elektronika.eml/03_elektronika.pdf [pregled] stevilka: None != '26-93586'
+04_paper.eml/04_paper.pdf [pregled] stevilka: None != 'DN546109'
+07_pekarna.eml/07_pekarna.pdf [pregled] stevilka: 'B8420/26' != '8420/26'
+08_elektronika.eml/08_elektronika.pdf [pregled] stevilka: None != '26-20887'
+09_paper.eml/09_paper.pdf [pregled] stevilka: None != 'DN333756'
+12_pekarna.eml/12_pekarna.pdf [pregled] stevilka: None != '4088/26'
+14_paper.eml/14_paper.pdf [pregled] stevilka: None != 'DN605468'
+17_pekarna.eml/17_pekarna.pdf [pregled] stevilka: None != '2741/26'
+19_paper.eml/19_paper.pdf [pregled] stevilka: None != 'DN431416'
+22_pekarna.eml/22_pekarna.pdf [pregled] stevilka: 'k3069/26' != '3069/26'
+27_pekarna.eml/27_pekarna.pdf [pregled] stevilka: 'g1681/26' != '1681/26'
+29_paper.eml/29_paper.pdf [pregled] stevilka: None != 'DN326693'
