@@ -13,7 +13,7 @@ Coding started today, later than the pitch planned (23 Nov).
 | 21 Dec: line items | done |
 | 21 Dec: review list | listing works, correcting a note does not |
 | 21 Dec: Excel export | not started |
-| 11 Jan: accuracy on 50 notes, report, demo | not started |
+| 11 Jan: accuracy on 50 notes, report, demo | measured on 55 generated notes, report and demo not started |
 
 ## 14 Dec 2026, session 1, after the checkpoint version
 
