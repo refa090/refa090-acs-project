@@ -26,6 +26,7 @@ Individual project for Agentic Computer Science, UL FRI, 2026/27.
 |---|---|---|
 | Claude Code | `claude-opus-5-5` | wrote, ran and fixed the code, tests and documents |
 | Ollama 0.40.22 | `qwen3:8b-q4_K_M` (ID `500a1f067a9f`) | part of the app: extracts the fields |
+| Ollama 0.40.22 | `qwen3.8:27b-mtp-q4_K_M` (ID `22130167c4c2`) | compared with the model above, optional in the app |
 
 The pitch planned the pi agent with Qwen 3.6 35B on dingo. That is not what was
 used so far. See `docs/AI_LOG.md`.
@@ -73,6 +74,20 @@ Final comparison on 55 new notes, run once after the code was frozen:
 In the harder set 10 notes are faulty on purpose, so 3 of the 13 reviews were
 not needed. "Checkpoint" is the git tag `checkpoint-2026-12-14`. All runs,
 including the earlier ones, are in `docs/results/`.
+
+### A larger model
+
+The same 55 notes, code and checks, 14 Dec 2026, RTX 5070 Ti with 16 GB:
+
+| | `qwen3:8b-q4_K_M` (default) | `qwen3.8:27b-mtp-q4_K_M` |
+|---|---|---|
+| Fields right, 25 harder notes | 877/907 | 906/907 |
+| Harder notes sent to review (10 had to be) | 13 | 10 |
+| Accepted with a wrong value, 55 notes | 0 | 0 |
+| Time for 55 notes, with loading | 178 s | 639 s |
+| Where it runs | GPU only | 76 % GPU, 24 % CPU |
+
+Pick a model with `run ... --model qwen3.8:27b-mtp-q4_K_M` (17 GB download).
 
 **Limits of these numbers:**
 

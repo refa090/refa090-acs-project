@@ -8,6 +8,7 @@ Source for the AI-use declaration in the report. One row per piece of work.
 |---|---|---|---|
 | `claude-opus-5-5` | Claude Code (desktop app) | 14 Dec 2026 | wrote all code, tests and documents in this repository so far |
 | `qwen3:8b-q4_K_M` | Ollama 0.40.22 | 14 Dec 2026 | runs inside the app, extracts fields; wrote no code |
+| `qwen3.8:27b-mtp-q4_K_M` | Ollama 0.40.22 | 14 Dec 2026 | compared with the 8B model on 55 notes; wrote no code |
 
 The student also used Claude to prepare the pitch slide in November 2026.
 
@@ -45,6 +46,11 @@ all the PDFs in the folder and check that you have not forgotten anything".
 
 The copied source line is asked from the model but not used in the checks. Reading
 the label directly from the page in code does the same job without trusting the model.
+
+### Larger model
+
+**Prompt:** "try qwen3.8 27b". The student chose the model. Both models were run
+on the same 55 notes; the 8B run gave exactly the earlier result again.
 
 **Reviewed by the student:** not yet. Fill in what you read, what you changed
 and what you rejected.

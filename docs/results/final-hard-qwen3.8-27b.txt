@@ -1,0 +1,11 @@
+stevilka      25/25   100.0 %
+datum         25/25   100.0 %
+dobavitelj    24/25    96.0 %
+artikel      208/208  100.0 %
+kolicina     208/208  100.0 %
+enota        208/208  100.0 %
+cena         208/208  100.0 %
+all fields   906/907   99.9 %
+status as expected: 25/25
+accepted with a wrong value: 0
+h23_polica.eml/h23_polica.pdf [pregled] dobavitelj: 'Neznana pot 3, 3000 Celje' != None
