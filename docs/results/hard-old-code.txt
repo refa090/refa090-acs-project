@@ -1,0 +1,27 @@
+stevilka      23/25    92.0 %
+datum         23/25    92.0 %
+dobavitelj    21/25    84.0 %
+artikel      209/209  100.0 %
+kolicina     163/209   78.0 %
+enota        209/209  100.0 %
+cena          57/209   27.3 %
+all fields   705/911   77.4 %
+status as expected: 17/25
+accepted with a wrong value: 10
+h02_kmetija.eml/h02_kmetija.pdf [pregled] stevilka: 'dobavnica' != None; kolicina: 1.0 != 21.0; cena: 21.0 != None; kolicina: 3905.0 != 19.3; cena: 19.3 != None; kolicina: 5470.0 != 34.0; cena: 34.0 != None; kolicina: 2184.0 != 4.4; cena: 4.4 != None
+h03_polica.eml/h03_polica.pdf [ok] dobavitelj: 'Kupec Primer d.o.o.' != 'Prazna Polica d.o.o.'
+h05_zmaj.eml/h05_zmaj.pdf [ok] cena: 38.0 != None; cena: 13.0 != None; cena: 40.0 != None; cena: 25.0 != None; cena: 17.0 != None; cena: 44.0 != None; cena: 19.0 != None; cena: 18.0 != None; cena: 13.0 != None; cena: 7.0 != None; cena: 7.0 != None; cena: 15.0 != None; cena: 17.0 != None; cena: 27.0 != None; cena: 6.0 != None; cena: 1.0 != None; cena: 30.0 != None; cena: 3.0 != None; cena: 49.0 != None; cena: 48.0 != None; cena: 9.0 != None; cena: 1.0 != None; cena: 26.0 != None; cena: 43.0 != None; cena: 38.0 != None; cena: 14.0 != None; cena: 20.0 != None; cena: 37.0 != None; cena: 18.0 != None
+h06_barve.eml/h06_barve.pdf [ok] datum: '2026-10-26' != None
+h07_kmetija.eml/h07_kmetija.pdf [pregled] kolicina: 1.0 != 7.9; cena: 7.9 != None; kolicina: 4681.0 != 6.0; cena: 6.0 != None; kolicina: 4418.0 != 8.9; cena: 8.9 != None
+h08_polica.eml/h08_polica.pdf [pregled] kolicina: 35.0 != 35.5
+h09_servis.eml/h09_servis.pdf [ok] dobavitelj: 'Izdajatelj' != None
+h10_zmaj.eml/h10_zmaj.pdf [ok] kolicina: 1.0 != 43.0; cena: 43.0 != None; cena: 34.0 != None; cena: 13.0 != None; cena: 32.0 != None; cena: 49.0 != None; cena: 31.0 != None; cena: 44.0 != None; cena: 1.0 != None; cena: 5.0 != None; cena: 34.0 != None; cena: 12.0 != None; cena: 20.0 != None; cena: 39.0 != None; cena: 41.0 != None; cena: 49.0 != None; cena: 18.0 != None; cena: 26.0 != None; cena: 20.0 != None; cena: 20.0 != None; cena: 25.0 != None; cena: 5.0 != None; cena: 24.0 != None; cena: 35.0 != None; cena: 36.0 != None; cena: 28.0 != None; cena: 23.0 != None; cena: 26.0 != None
+h11_barve.eml/h11_barve.pdf [ok] stevilka: '4. 12. 2026' != None
+h12_kmetija.eml/h12_kmetija.pdf [pregled] kolicina: 1.0 != 25.6; cena: 25.6 != None; kolicina: 2.0 != 21.2; cena: 21.2 != None
+h13_polica.eml/h13_polica.pdf [pregled] dobavitelj: 'Kupec Primer d.o.o.' != 'Prazna Polica d.o.o.'
+h15_zmaj.eml/h15_zmaj.pdf [ok] kolicina: 1.0 != 16.0; cena: 16.0 != None; cena: 24.0 != None; kolicina: 3.0 != 46.0; cena: 46.0 != None; cena: 8.0 != None; cena: 5.0 != None; cena: 30.0 != None; cena: 5.0 != None; cena: 4.0 != None; kolicina: 4.0 != 46.0; cena: 46.0 != None; cena: 36.0 != None; cena: 9.0 != None; cena: 49.0 != None; cena: 28.0 != None; cena: 26.0 != None; cena: 20.0 != None; cena: 15.0 != None; cena: 21.0 != None; cena: 33.0 != None; cena: 35.0 != None; cena: 40.0 != None; cena: 24.0 != None; cena: 32.0 != None; cena: 26.0 != None; cena: 3.0 != None; cena: 19.0 != None; cena: 6.0 != None
+h17_kmetija.eml/h17_kmetija.pdf [pregled] datum: '2026-09-08' != None; kolicina: 1.0 != 27.0; cena: 27.0 != None; kolicina: 7734.0 != 1.7; cena: 1.7 != None; kolicina: 6531.0 != 8.1; cena: 8.1 != None; kolicina: 4711.0 != 40.0; cena: 40.0 != None
+h20_zmaj.eml/h20_zmaj.pdf [ok] kolicina: 1.0 != 14.0; cena: 14.0 != None; cena: 8.0 != None; cena: 15.0 != None; cena: 47.0 != None; cena: 27.0 != None; cena: 23.0 != None; cena: 12.0 != None; cena: 29.0 != None; cena: 26.0 != None; cena: 13.0 != None; cena: 47.0 != None; cena: 40.0 != None; cena: 11.0 != None; cena: 48.0 != None; cena: 14.0 != None; cena: 25.0 != None; cena: 33.0 != None; cena: 25.0 != None; cena: 17.0 != None; cena: 44.0 != None; cena: 9.0 != None; cena: 6.0 != None; cena: 49.0 != None; cena: 39.0 != None; cena: 26.0 != None; cena: 39.0 != None; cena: 8.0 != None; cena: 26.0 != None; cena: 14.0 != None; cena: 16.0 != None
+h22_kmetija.eml/h22_kmetija.pdf [pregled] kolicina: 1.0 != 34.0; cena: 34.0 != None; cena: 24.9 != None
+h23_polica.eml/h23_polica.pdf [ok] dobavitelj: 'Kupec Primer d.o.o.' != None
+h25_zmaj.eml/h25_zmaj.pdf [ok] kolicina: 1.0 != 29.0; cena: 29.0 != None; kolicina: 2.0 != None; kolicina: 3.0 != 43.0; cena: 43.0 != None; kolicina: 4.0 != 24.0; cena: 24.0 != None; kolicina: 5.0 != 24.0; cena: 24.0 != None; kolicina: 6.0 != 37.0; cena: 37.0 != None; kolicina: 7.0 != 3.0; cena: 3.0 != None; kolicina: 8.0 != 20.0; cena: 20.0 != None; kolicina: 9.0 != 2.0; cena: 2.0 != None; kolicina: 10.0 != 23.0; cena: 23.0 != None; kolicina: 11.0 != 30.0; cena: 30.0 != None; kolicina: 12.0 != 40.0; cena: 40.0 != None; kolicina: 13.0 != 33.0; cena: 33.0 != None; kolicina: 14.0 != 45.0; cena: 45.0 != None; kolicina: 15.0 != 14.0; cena: 14.0 != None; kolicina: 16.0 != 1.0; cena: 1.0 != None; kolicina: 17.0 != 3.0; cena: 3.0 != None; kolicina: 18.0 != 36.0; cena: 36.0 != None; kolicina: 19.0 != 17.0; cena: 17.0 != None; kolicina: 20.0 != 13.0; cena: 13.0 != None; kolicina: 21.0 != 19.0; cena: 19.0 != None; kolicina: 22.0 != 42.0; cena: 42.0 != None; kolicina: 23.0 != 21.0; cena: 21.0 != None; kolicina: 24.0 != 43.0; cena: 43.0 != None; kolicina: 25.0 != 27.0; cena: 27.0 != None; kolicina: 26.0 != 11.0; cena: 11.0 != None
