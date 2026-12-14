@@ -1,0 +1,12 @@
+stevilka      25/25   100.0 %
+datum         25/25   100.0 %
+dobavitelj    25/25   100.0 %
+artikel      209/209  100.0 %
+kolicina     205/209   98.1 %
+enota        209/209  100.0 %
+cena         209/209  100.0 %
+all fields   907/911   99.6 %
+status as expected: 23/25
+accepted with a wrong value: 0
+h07_kmetija.eml/h07_kmetija.pdf [pregled] kolicina: None != 7.9; kolicina: None != 6.0; kolicina: None != 8.9
+h08_polica.eml/h08_polica.pdf [pregled] kolicina: None != 35.5
