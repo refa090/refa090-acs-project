@@ -13,7 +13,9 @@ def main():
     ap = argparse.ArgumentParser(prog="inboxsumm")
     ap.add_argument("--db", default="data/inboxsumm.db")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("run", help="process new emails").add_argument("folder")
+    run_cmd = sub.add_parser("run", help="process new emails")
+    run_cmd.add_argument("folder")
+    run_cmd.add_argument("--company", help="our own company name, so it is never taken as the supplier")
     sub.add_parser("list", help="show accepted notes")
     sub.add_parser("review", help="show notes that need a person")
     args = ap.parse_args()
@@ -22,7 +24,7 @@ def main():
     if args.cmd == "run":
         counts = {}
         try:
-            for source, status, reasons in run(con, args.folder):
+            for source, status, reasons in run(con, args.folder, args.company):
                 counts[status] = counts.get(status, 0) + 1
                 print(f"{status:<10} {source}" + (f"  ({'; '.join(reasons)})" if reasons else ""))
         except ModelUnavailable as e:

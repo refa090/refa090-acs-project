@@ -1,95 +1,106 @@
-"""Plain-code checks of what the model returned. No model is involved here."""
+"""Plain-code checks of what the model returned. No model is involved here.
 
+A value that fails its own check is removed, so the database never holds a value
+known to be wrong. The reason keeps what the model said. Nothing is corrected.
+"""
+
+import copy
 import re
-from datetime import date
 
-MONTHS = {}
-for _i, _names in enumerate([
-        "januar january", "februar february", "marec march", "april", "maj may", "junij june",
-        "julij july", "avgust august", "september", "oktober october", "november",
-        "december"], 1):
-    for _n in _names.split():
-        MONTHS[_n] = _i
+from .layout import date_places, find_dates, number_places, numbers_in, squash, table_rows
+
+# Words that name a field. The model sometimes returns the label instead of the value.
+LABELS = {"dobavitelj", "izdajatelj", "pošiljatelj", "kupec", "prejemnik", "naslovnik",
+          "supplier", "issuer", "seller", "consignee", "buyer"}
 
 
-def _squash(s):
-    return re.sub(r"\s+", " ", s).strip().casefold()
-
-
-def dates_in(text):
-    """Every date printed in the text, as ISO strings."""
-    found = re.findall(r"\b(\d{4})-(\d{2})-(\d{2})\b", text)
-    found += [(y, m, d) for d, m, y in re.findall(r"\b(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})\b", text)]
-    for d, m, y in re.findall(r"\b(\d{1,2})\.?\s+([^\W\d]+)\s+(\d{4})\b", text):
-        if m.lower() in MONTHS:
-            found.append((y, MONTHS[m.lower()], d))
-    out = set()
-    for y, m, d in found:
-        try:
-            out.add(date(int(y), int(m), int(d)).isoformat())
-        except ValueError:
-            pass
-    return out
-
-
-def numbers_in(text):
-    """Every number printed in the text, read with both decimal styles."""
-    out = set()
-    for tok in re.findall(r"\d[\d.,]*", text):
-        tok = tok.rstrip(".,")
-        for t in (tok.replace(".", "").replace(",", "."), tok.replace(",", "")):
-            try:
-                out.add(round(float(t), 4))
-            except ValueError:
-                pass
-    return out
-
-
-def check(note, text):
-    """Return the reasons why a person should look at this note (empty = fine)."""
+def review(note, text, company=None):
+    """Return (note without the rejected values, reasons). No reasons = accept."""
+    note = copy.deepcopy(note)
     reasons = []
-    flat = _squash(text)
-    numbers = numbers_in(text)
+    flat = squash(text)
+
+    def reject(where, key, why):
+        reasons.append(f"{why} (model: {where[key]})")
+        where[key] = None
 
     for field in ("stevilka", "datum", "dobavitelj"):
         if not (note.get(field) or "").strip():
+            note[field] = None
             reasons.append(f"manjka {field}")
 
-    for field in ("stevilka", "dobavitelj"):
-        value = _squash(note.get(field) or "")
-        if value and value not in flat:
-            reasons.append(f"{field} ni v besedilu")
-    number = _squash(note.get("stevilka") or "")
-    if number and not re.search(r"\d", number):
-        reasons.append("stevilka nima nobene števke")
-    # Same line only: in a table the heading above a value belongs to another column.
-    order = re.compile(r"(naročil\w*|order)[\s:.]*" + re.escape(number) + r"(?!\w)")
-    if number and any(order.search(_squash(line)) for line in text.splitlines()):
-        reasons.append("stevilka je številka naročila")
-    if note.get("datum") and note["datum"] not in dates_in(text):
-        reasons.append("datum ni v besedilu")
+    number = note["stevilka"]
+    if number:
+        places = number_places(text, number)
+        if not re.search(r"\d", number):
+            reject(note, "stevilka", "stevilka nima nobene števke")
+        elif find_dates(number):
+            reject(note, "stevilka", "stevilka je datum")
+        elif not places:
+            reject(note, "stevilka", "stevilka ni v besedilu")
+        elif all(places):
+            reject(note, "stevilka", "stevilka je številka naročila")
+
+    if note["datum"]:
+        places = date_places(text, note["datum"])
+        if not places:
+            reject(note, "datum", "datum ni v besedilu")
+        elif all(places):
+            reject(note, "datum", "datum je datum naročila")
+
+    supplier = squash(note["dobavitelj"] or "")
+    if supplier:
+        if supplier not in flat:
+            reject(note, "dobavitelj", "dobavitelj ni v besedilu")
+        elif set(re.findall(r"\w+", supplier)) <= LABELS:
+            reject(note, "dobavitelj", "dobavitelj je samo napis")
+        elif re.search(r"\b\d{4}\b|www\.|@", supplier):
+            reasons.append("dobavitelj vsebuje tudi naslov")
+        elif company and squash(company) in supplier:
+            reject(note, "dobavitelj", "dobavitelj je naše podjetje")
 
     items = note.get("postavke") or []
     if not items:
         reasons.append("ni postavk")
+    rows = table_rows(text)
+    if rows is None and items:
+        reasons.append("stolpec količine ni prepoznan")
+    free = list(rows or [])
     for i, p in enumerate(items, 1):
-        if not p.get("artikel") or _squash(p["artikel"]) not in flat:
-            reasons.append(f"postavka {i}: artikel ni v besedilu")
+        name = squash(p.get("artikel") or "")
+        if not name or name not in flat:
+            reject(p, "artikel", f"postavka {i}: artikel ni v besedilu")
         if not p.get("enota"):
             reasons.append(f"postavka {i}: manjka enota")
-        qty = p.get("kolicina")
-        if qty is None or qty <= 0:
-            reasons.append(f"postavka {i}: neveljavna količina")
-        elif round(qty, 4) not in numbers:
-            reasons.append(f"postavka {i}: količina ni v besedilu")
-        if p.get("cena") is not None and round(p["cena"], 4) not in numbers:
-            reasons.append(f"postavka {i}: cena ni v besedilu")
+        row = next((r for r in free if name and name in r["line"]), None)
+        if row:
+            free.remove(row)
+        elif rows is not None:
+            reasons.append(f"postavka {i}: vrstica v tabeli ni najdena")
+        for key, label in (("kolicina", "količina"), ("cena", "cena")):
+            value = p.get(key)
+            if value is None:
+                if key == "kolicina" or (row and row["cena"]):
+                    reasons.append(f"postavka {i}: manjka {label}")
+            elif key == "kolicina" and value <= 0:
+                reject(p, key, f"postavka {i}: neveljavna količina")
+            elif row and round(value, 4) not in numbers_in(row[key] or ""):
+                reject(p, key, f"postavka {i}: {label} ni v svojem stolpcu")
+            elif not row and round(value, 4) not in numbers_in(text):
+                reject(p, key, f"postavka {i}: {label} ni v besedilu")
+    skipped = sum(1 for r in free if r["kolicina"])
+    if skipped:
+        reasons.append(f"izpuščene vrstice tabele: {skipped}")
 
-    # The printed total catches swapped columns and skipped rows.
+    # The printed total catches mistakes in the document itself.
     total = note.get("skupaj")
-    if total is not None and items:
-        if any(p.get("cena") is None or p.get("kolicina") is None for p in items):
-            reasons.append("skupaj je naveden, manjkajo pa cene ali količine")
-        elif abs(sum(p["cena"] * p["kolicina"] for p in items) - total) > 0.01 * len(items) + 0.005:
-            reasons.append("vsota postavk se ne ujema s skupnim zneskom")
-    return reasons
+    priced = [p for p in items if p.get("cena") is not None and p.get("kolicina") is not None]
+    if total is not None and priced and len(priced) == len(items):
+        if abs(sum(p["cena"] * p["kolicina"] for p in items) - total) > 0.01 * len(items) + 0.005:
+            reasons.append(f"vsota postavk se ne ujema s skupnim zneskom (model: {total})")
+    return note, reasons
+
+
+def check(note, text, company=None):
+    """Only the reasons, see review()."""
+    return review(note, text, company)[1]
