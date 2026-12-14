@@ -20,7 +20,7 @@ SQLite. No document leaves the computer.
    `.eml` files. Reading a live mailbox over IMAP is not built yet.
 2. `pdftext.py`: extract the text layer. A PDF without text is not guessed at.
 3. `extract.py`: the model returns JSON that must follow a fixed schema.
-4. `validate.py`: plain code checks the JSON. The model never decides whether
+4. `validate.py` and `layout.py`: plain code checks the JSON. The model never decides whether
    its own answer is correct.
 5. `db.py`: write the note and its line items in one transaction.
 
@@ -30,6 +30,10 @@ SQLite. No document leaves the computer.
   (review) with the reasons written down.
 - Every extracted value must be found in the PDF text. A value that is not there
   was invented by the model.
+- It must also stand under the right label: not next to "naročilo" (order), and
+  quantity and price in their own table columns.
+- A rejected value is removed from the note and kept in the reason. Code never
+  puts another value in its place.
 - The same supplier and note number is stored once.
 - Missing values stay empty. They are never filled in.
 - Test data is made up. No real company or delivery note is in this repository.

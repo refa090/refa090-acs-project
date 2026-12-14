@@ -15,17 +15,26 @@ Coding started today, later than the pitch planned (23 Nov).
 | 21 Dec: Excel export | not started |
 | 11 Jan: accuracy on 50 notes, report, demo | not started |
 
+## 14 Dec 2026, session 1, after the checkpoint version
+
+Asked why two fields were wrong and how to improve that. A harder set showed the
+checks were too weak: 10 of 25 notes were accepted with wrong values, mostly a
+quantity stored as a price. Now each value is checked against its label or column,
+rejected values are removed, and the buyer is never accepted as the supplier.
+
 ## Next
 
 1. Read a test mailbox over IMAP. The password comes from an environment variable, never from the repository.
 2. Excel export.
 3. Accept or correct a note from the review list.
-4. New layouts the prompt was not tuned on, up to 50 notes.
+4. Layouts made by somebody else, or real anonymised notes.
 5. Report in the ERK template.
 
 ## Known problems
 
-- With no number on the note, the model returns the label "DOBAVNICA št." instead of null. The check catches it.
-- With no date, the model invented one (2026-01-13). The check catches it.
-- If the model picked the order date or, in a table layout, the order number, the checks would not notice, because both are really printed on the page.
+- On tables without a price column the model often puts the quantity under price. The checks catch it, but a person has to fix the note.
+- On long tables (about 30 rows) the model sometimes skips or mixes rows. The checks catch a skipped row.
+- A table whose quantity heading is not recognised always goes to review.
+- The supplier is checked against our own name and field labels. Any other company printed on the page would be accepted.
+- Units are only checked for being present.
 - Scans have no text layer and always go to review.

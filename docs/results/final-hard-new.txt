@@ -1,0 +1,14 @@
+stevilka      25/25   100.0 %
+datum         25/25   100.0 %
+dobavitelj    25/25   100.0 %
+artikel      198/208   95.2 %
+kolicina     192/208   92.3 %
+enota        205/208   98.6 %
+cena         207/208   99.5 %
+all fields   877/907   96.7 %
+status as expected: 22/25
+accepted with a wrong value: 0
+h02_kmetija.eml/h02_kmetija.pdf [pregled] kolicina: None != 34.3; kolicina: None != 32.2; kolicina: None != 6.5
+h05_zmaj.eml/h05_zmaj.pdf [pregled] artikel: 'Mapa črn' != 'Flomaster črn'
+h15_zmaj.eml/h15_zmaj.pdf [pregled] artikel: 'Flomaster rjav' != 'Svinčnik HB'; kolicina: 49.0 != 18.0; enota: 'kos' != 'pak'; artikel: 'Zvezek A4 brez' != 'Flomaster rjav'; kolicina: 46.0 != 49.0; artikel: 'Mapa modra' != 'Zvezek A4 brez'; kolicina: 10.0 != 46.0; artikel: 'Mapa rumena' != 'Mapa modra'; kolicina: 31.0 != 10.0; artikel: 'Zvezek A5 karo' != 'Mapa rumena'; kolicina: 2.0 != 31.0; artikel: 'Flomaster siv' != 'Zvezek A5 karo'; kolicina: 48.0 != 2.0; artikel: 'Zvezek A4 karo' != 'Flomaster siv'; kolicina: 47.0 != 48.0; artikel: 'Svinčnik 4B' != 'Zvezek A4 karo'; kolicina: 15.0 != 47.0; enota: 'pak' != 'kos'; artikel: '(manjka)' != 'Svinčnik 4B'; kolicina: '(manjka)' != 15.0; enota: '(manjka)' != 'pak'; cena: '(manjka)' != None
+h17_kmetija.eml/h17_kmetija.pdf [pregled] kolicina: None != 19.8; kolicina: None != 34.0; kolicina: None != 30.8; kolicina: None != 8.7

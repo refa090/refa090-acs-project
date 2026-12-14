@@ -31,5 +31,20 @@ all the PDFs in the folder and check that you have not forgotten anything".
 | Checks | unit tests, then runs 2 and 3; run 2 exposed a false accept, which got its own test |
 | Accuracy | one run on 30 unseen notes, no changes afterwards |
 
+### Improvement after the first measurements
+
+**Prompts:** "why were 2 not correct"; "how could we improve this"; "yes, add it"
+(to three proposals: copied source line, removing wrong values, harder test set).
+
+| Part | How it was verified before the commit |
+|---|---|
+| 25 harder notes | extracted text of 7 notes read; old samples regenerated unchanged |
+| Label and column checks | unit tests; all correct values of both sets pass or fail as expected |
+| Number parsing | a unit test showed that 2,5 was also read as 25, fixed |
+| Accuracy | old and new version once on 55 new notes, no changes afterwards |
+
+The copied source line is asked from the model but not used in the checks. Reading
+the label directly from the page in code does the same job without trusting the model.
+
 **Reviewed by the student:** not yet. Fill in what you read, what you changed
 and what you rejected.

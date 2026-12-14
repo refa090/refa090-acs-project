@@ -15,10 +15,10 @@ Individual project for Agentic Computer Science, UL FRI, 2026/27.
 |---|---|---|---|
 | G1 | An emailed PDF note becomes database rows with one command | run the demo below | works from `.eml` files, IMAP mailbox not built |
 | G2 | Number, date, supplier and all line items are extracted | `tools/evaluate.py` | works on digital PDFs |
-| G3 | A note with a wrong or missing value is never accepted silently | "accepted with a wrong value" is 0 | 0 in the last two runs |
+| G3 | A note with a wrong or missing value is never accepted silently | "accepted with a wrong value" is 0 | 0 of 55 new notes |
 | G4 | Doubtful notes are listed with a reason | `inboxsumm review` | works, cannot be corrected in the app yet |
 | G5 | Accepted notes can be exported to Excel | open the file | not started |
-| G6 | Accuracy is reported per field on 50 labelled notes | `docs/results/` | measured on 30 + 30 generated notes |
+| G6 | Accuracy is reported per field on 50 labelled notes | `docs/results/` | measured on 55 new generated notes, no real ones |
 
 ## Agentic stack
 
@@ -44,11 +44,12 @@ $env:PYTHONPATH = "src"
 ## Run and demo
 
 ```powershell
-.\.venv\Scripts\python.exe -m inboxsumm run tests/samples   # 30 emails, about 2 minutes on an RTX 5070 Ti
+.\.venv\Scripts\python.exe -m inboxsumm run tests/samples --company "Kupec Primer d.o.o."   # 30 emails, about 2 minutes on an RTX 5070 Ti
 .\.venv\Scripts\python.exe -m inboxsumm list                # accepted notes with line items
 .\.venv\Scripts\python.exe -m inboxsumm review              # notes that need a person, with reasons
 ```
 
+`--company` is our own name, so the app never takes the buyer for the supplier.
 A second `run` skips what is already stored. The database is `data/inboxsumm.db`.
 
 Tests and accuracy:
@@ -60,21 +61,30 @@ Tests and accuracy:
 
 ## Results so far
 
-| Run | Note number | All fields | Accepted with a wrong value |
-|---|---|---|---|
-| 1, first prompt | 16/29 | 482/495 | 0 |
-| 2, number described in the prompt | 28/29 | 490/495 | 1 |
-| 3, checks fixed | 28/29 | 494/495 | 0 |
-| 30 unseen notes (seed 77) | 28/29 | 461/463 | 0 |
+Final comparison on 55 new notes, run once after the code was frozen:
 
-One of each 30 notes is a scan without text and is not counted in the fields.
+| Notes | Version | Fields right | Sent to review | Accepted with a wrong value |
+|---|---|---|---|---|
+| 30, known layouts (seed 501) | checkpoint | 522/523 | 3 | 0 |
+| 30, known layouts (seed 501) | current | 523/523 | 3 | 0 |
+| 25, harder layouts (seed 502) | checkpoint | 597/907 | 8 | **10** |
+| 25, harder layouts (seed 502) | current | 877/907 | 13 | **0** |
 
-**Limits of these numbers:** all notes are generated from the same five layouts,
-so the unseen set has new values but not new layouts. Real notes will be harder.
+In the harder set 10 notes are faulty on purpose, so 3 of the 13 reviews were
+not needed. "Checkpoint" is the git tag `checkpoint-2026-12-14`. All runs,
+including the earlier ones, are in `docs/results/`.
+
+**Limits of these numbers:**
+
+- Fields are compared after the checks. A rejected value is empty, so it counts
+  as right only if the note really has no such value.
+- The current version is told our own company name, the checkpoint version had no such option.
+- The notes are generated. The new ones have new values, but the same ten layouts
+  the checks were written for. Real notes will be harder.
 
 ## Layout
 
 - `src/inboxsumm/`: the app
-- `tools/`: sample generator and evaluation
-- `tests/`: unit tests and 30 made-up notes with correct values
+- `tools/`: two sample generators and evaluation
+- `tests/`: unit tests, 30 made-up notes and 25 harder ones, with correct values
 - `docs/`: specification, progress, AI log, results

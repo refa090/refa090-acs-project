@@ -1,0 +1,11 @@
+stevilka      29/29   100.0 %
+datum         29/29   100.0 %
+dobavitelj    29/29   100.0 %
+artikel      109/109  100.0 %
+kolicina     109/109  100.0 %
+enota        109/109  100.0 %
+cena         109/109  100.0 %
+all fields   523/523  100.0 %
+status as expected: 30/30
+accepted with a wrong value: 0
+
