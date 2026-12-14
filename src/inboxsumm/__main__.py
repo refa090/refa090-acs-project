@@ -2,9 +2,10 @@
 
 import argparse
 import sys
+from functools import partial
 
 from . import db
-from .extract import ModelUnavailable
+from .extract import MODEL, ModelUnavailable, extract
 from .pipeline import run
 
 
@@ -16,6 +17,7 @@ def main():
     run_cmd = sub.add_parser("run", help="process new emails")
     run_cmd.add_argument("folder")
     run_cmd.add_argument("--company", help="our own company name, so it is never taken as the supplier")
+    run_cmd.add_argument("--model", default=MODEL, help="pinned Ollama model tag (default: %(default)s)")
     sub.add_parser("list", help="show accepted notes")
     sub.add_parser("review", help="show notes that need a person")
     args = ap.parse_args()
@@ -24,7 +26,8 @@ def main():
     if args.cmd == "run":
         counts = {}
         try:
-            for source, status, reasons in run(con, args.folder, args.company):
+            for source, status, reasons in run(con, args.folder, args.company,
+                                               partial(extract, model=args.model)):
                 counts[status] = counts.get(status, 0) + 1
                 print(f"{status:<10} {source}" + (f"  ({'; '.join(reasons)})" if reasons else ""))
         except ModelUnavailable as e:

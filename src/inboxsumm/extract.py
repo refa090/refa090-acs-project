@@ -70,7 +70,7 @@ class BadAnswer(Exception):
     """The model replied with something that is not the agreed JSON."""
 
 
-def _request(path, body=None, timeout=300):
+def _request(path, body=None, timeout=1800):
     data = None if body is None else json.dumps(body).encode("utf-8")
     req = urllib.request.Request(URL + path, data=data, headers={"Content-Type": "application/json"})
     try:
