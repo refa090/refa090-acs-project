@@ -1,0 +1,1506 @@
+{
+ "h01_barve.eml/h01_barve.pdf": {
+  "stevilka": "70824",
+  "datum": "2026-09-14",
+  "dobavitelj": "Domišljijske Barve d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Razredčilo 0,5 l",
+    "kolicina": 18.0,
+    "enota": "kos",
+    "cena": 35.02
+   },
+   {
+    "artikel": "Lak mat",
+    "kolicina": 24.6,
+    "enota": "l",
+    "cena": 76.94
+   },
+   {
+    "artikel": "Barva bela 10 l",
+    "kolicina": 22.0,
+    "enota": "kos",
+    "cena": 36.61
+   },
+   {
+    "artikel": "Kit za les",
+    "kolicina": 10.6,
+    "enota": "kg",
+    "cena": 90.28
+   },
+   {
+    "artikel": "Čopič 50 mm",
+    "kolicina": 42.0,
+    "enota": "kos",
+    "cena": 102.96
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h02_kmetija.eml/h02_kmetija.pdf": {
+  "stevilka": null,
+  "datum": "2026-10-21",
+  "dobavitelj": "Neobstoječa Kmetija Škrjanec",
+  "postavke": [
+   {
+    "artikel": "Jajca M 10/1",
+    "kolicina": 21.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Krompir pozni",
+    "kolicina": 19.3,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Med cvetlični 900 g",
+    "kolicina": 34.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Korenje",
+    "kolicina": 4.4,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "napaka": "stevilka",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h03_polica.eml/h03_polica.pdf": {
+  "stevilka": "PP2609.674",
+  "datum": "2026-09-11",
+  "dobavitelj": "Prazna Polica d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Polica hrast 80x20",
+    "kolicina": 8.0,
+    "enota": "kos",
+    "cena": 36.7
+   },
+   {
+    "artikel": "Robni trak",
+    "kolicina": 25.4,
+    "enota": "m",
+    "cena": 61.09
+   },
+   {
+    "artikel": "Plošča iverna 18",
+    "kolicina": 4.1,
+    "enota": "m2",
+    "cena": 3.87
+   },
+   {
+    "artikel": "Vložek 6 mm",
+    "kolicina": 41.0,
+    "enota": "pak",
+    "cena": 14.96
+   },
+   {
+    "artikel": "Nosilec kovinski",
+    "kolicina": 9.0,
+    "enota": "par",
+    "cena": 40.77
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h04_servis.eml/h04_servis.pdf": {
+  "stevilka": "2026/593/D",
+  "datum": "2026-10-07",
+  "dobavitelj": "Fiktivni Servis Žagar s.p.",
+  "postavke": [
+   {
+    "artikel": "Delo mehanika",
+    "kolicina": 36.1,
+    "enota": "ura",
+    "cena": 32.64
+   },
+   {
+    "artikel": "Tesnilo 22x3",
+    "kolicina": 39.0,
+    "enota": "kos",
+    "cena": 3.53
+   },
+   {
+    "artikel": "Filter olja F-12",
+    "kolicina": 45.0,
+    "enota": "kos",
+    "cena": 94.25
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h05_zmaj.eml/h05_zmaj.pdf": {
+  "stevilka": "ZM-3285-B",
+  "datum": "2026-09-13",
+  "dobavitelj": "Papirnati Zmaj d.d.",
+  "postavke": [
+   {
+    "artikel": "Svinčnik 4B",
+    "kolicina": 38.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa črna",
+    "kolicina": 13.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster moder",
+    "kolicina": 40.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 karo",
+    "kolicina": 25.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rjav",
+    "kolicina": 17.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rdeč",
+    "kolicina": 44.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C5",
+    "kolicina": 19.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa zelena",
+    "kolicina": 18.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster črn",
+    "kolicina": 13.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rdeča",
+    "kolicina": 7.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 2B",
+    "kolicina": 7.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta B5",
+    "kolicina": 15.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rumena",
+    "kolicina": 17.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster zelen",
+    "kolicina": 27.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 črte",
+    "kolicina": 6.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C6",
+    "kolicina": 1.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 črte",
+    "kolicina": 30.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster siv",
+    "kolicina": 3.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 brez",
+    "kolicina": 49.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 2H",
+    "kolicina": 48.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster vijoličen",
+    "kolicina": 9.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster oranžen",
+    "kolicina": 1.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta DL",
+    "kolicina": 26.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta A4",
+    "kolicina": 43.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik H",
+    "kolicina": 38.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa modra",
+    "kolicina": 14.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 karo",
+    "kolicina": 20.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik HB",
+    "kolicina": 37.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 brez",
+    "kolicina": 18.0,
+    "enota": "kos",
+    "cena": null
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h06_barve.eml/h06_barve.pdf": {
+  "stevilka": "35087",
+  "datum": null,
+  "dobavitelj": "Domišljijske Barve d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Razredčilo 0,5 l",
+    "kolicina": 37.0,
+    "enota": "kos",
+    "cena": 17.91
+   },
+   {
+    "artikel": "Lak mat",
+    "kolicina": 28.8,
+    "enota": "l",
+    "cena": 15.88
+   }
+  ],
+  "napaka": "datum",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h07_kmetija.eml/h07_kmetija.pdf": {
+  "stevilka": "K-17/2026",
+  "datum": "2026-11-21",
+  "dobavitelj": "Neobstoječa Kmetija Škrjanec",
+  "postavke": [
+   {
+    "artikel": "Čebula rdeča",
+    "kolicina": 7.9,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Med cvetlični 900 g",
+    "kolicina": 6.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Korenje",
+    "kolicina": 8.9,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h08_polica.eml/h08_polica.pdf": {
+  "stevilka": "PP2611.923",
+  "datum": "2026-11-12",
+  "dobavitelj": "Prazna Polica d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Plošča iverna 18",
+    "kolicina": 35.5,
+    "enota": "m2",
+    "cena": 77.19
+   },
+   {
+    "artikel": "Vložek 6 mm",
+    "kolicina": null,
+    "enota": "pak",
+    "cena": 70.09
+   },
+   {
+    "artikel": "Nosilec kovinski",
+    "kolicina": 17.0,
+    "enota": "par",
+    "cena": 10.33
+   },
+   {
+    "artikel": "Polica hrast 80x20",
+    "kolicina": 3.0,
+    "enota": "kos",
+    "cena": 51.96
+   },
+   {
+    "artikel": "Robni trak",
+    "kolicina": 34.4,
+    "enota": "m",
+    "cena": 72.85
+   }
+  ],
+  "napaka": "kolicina",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h09_servis.eml/h09_servis.pdf": {
+  "stevilka": "2026/159/D",
+  "datum": "2026-11-24",
+  "dobavitelj": null,
+  "postavke": [
+   {
+    "artikel": "Tesnilo 22x3",
+    "kolicina": 49.0,
+    "enota": "kos",
+    "cena": 19.17
+   },
+   {
+    "artikel": "Filter olja F-12",
+    "kolicina": 32.0,
+    "enota": "kos",
+    "cena": 22.15
+   },
+   {
+    "artikel": "Zavorne ploščice",
+    "kolicina": 31.0,
+    "enota": "komplet",
+    "cena": 44.23
+   }
+  ],
+  "napaka": "dobavitelj",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h10_zmaj.eml/h10_zmaj.pdf": {
+  "stevilka": "ZM-8518-B",
+  "datum": "2026-10-18",
+  "dobavitelj": "Papirnati Zmaj d.d.",
+  "postavke": [
+   {
+    "artikel": "Mapa črna",
+    "kolicina": 43.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 karo",
+    "kolicina": 34.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 2H",
+    "kolicina": 13.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster moder",
+    "kolicina": 32.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 brez",
+    "kolicina": 49.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa zelena",
+    "kolicina": 31.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rumena",
+    "kolicina": 44.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik HB",
+    "kolicina": 1.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C5",
+    "kolicina": 5.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rjav",
+    "kolicina": 34.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster zelen",
+    "kolicina": 12.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rdeča",
+    "kolicina": 20.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa bela",
+    "kolicina": 39.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C6",
+    "kolicina": 41.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 4B",
+    "kolicina": 49.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster siv",
+    "kolicina": 18.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster črn",
+    "kolicina": 26.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta DL",
+    "kolicina": 20.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik H",
+    "kolicina": 20.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster oranžen",
+    "kolicina": 25.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster vijoličen",
+    "kolicina": 5.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 črte",
+    "kolicina": 24.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta B5",
+    "kolicina": 35.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta A4",
+    "kolicina": 36.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 črte",
+    "kolicina": 28.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa modra",
+    "kolicina": 23.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rdeč",
+    "kolicina": 26.0,
+    "enota": "kos",
+    "cena": null
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h11_barve.eml/h11_barve.pdf": {
+  "stevilka": null,
+  "datum": "2026-12-04",
+  "dobavitelj": "Domišljijske Barve d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Razredčilo 0,5 l",
+    "kolicina": 32.0,
+    "enota": "kos",
+    "cena": 21.16
+   },
+   {
+    "artikel": "Lak mat",
+    "kolicina": 22.3,
+    "enota": "l",
+    "cena": 107.19
+   },
+   {
+    "artikel": "Čopič 50 mm",
+    "kolicina": 42.0,
+    "enota": "kos",
+    "cena": 113.37
+   },
+   {
+    "artikel": "Barva bela 10 l",
+    "kolicina": 2.0,
+    "enota": "kos",
+    "cena": 55.89
+   }
+  ],
+  "napaka": "stevilka",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h12_kmetija.eml/h12_kmetija.pdf": {
+  "stevilka": "K-58/2026",
+  "datum": "2026-10-21",
+  "dobavitelj": "Neobstoječa Kmetija Škrjanec",
+  "postavke": [
+   {
+    "artikel": "Čebula rdeča",
+    "kolicina": 25.6,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Korenje",
+    "kolicina": 21.2,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h13_polica.eml/h13_polica.pdf": {
+  "stevilka": "PP2611.595",
+  "datum": "2026-11-24",
+  "dobavitelj": "Prazna Polica d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Polica hrast 80x20",
+    "kolicina": 34.0,
+    "enota": "kos",
+    "cena": 1.15
+   },
+   {
+    "artikel": "Plošča iverna 18",
+    "kolicina": 15.8,
+    "enota": "m2",
+    "cena": 69.72
+   },
+   {
+    "artikel": "Nosilec kovinski",
+    "kolicina": 36.0,
+    "enota": "par",
+    "cena": 103.02
+   },
+   {
+    "artikel": "Robni trak",
+    "kolicina": 4.8,
+    "enota": "m",
+    "cena": 34.7
+   },
+   {
+    "artikel": "Vložek 6 mm",
+    "kolicina": 9.0,
+    "enota": "pak",
+    "cena": 114.04
+   }
+  ],
+  "napaka": "skupaj",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h14_servis.eml/h14_servis.pdf": {
+  "stevilka": "2026/433/D",
+  "datum": "2026-09-30",
+  "dobavitelj": "Fiktivni Servis Žagar s.p.",
+  "postavke": [
+   {
+    "artikel": "Delo mehanika",
+    "kolicina": 14.9,
+    "enota": "ura",
+    "cena": 47.33
+   },
+   {
+    "artikel": "Tesnilo 22x3",
+    "kolicina": 19.0,
+    "enota": "kos",
+    "cena": 38.46
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h15_zmaj.eml/h15_zmaj.pdf": {
+  "stevilka": "ZM-9519-B",
+  "datum": "2026-11-27",
+  "dobavitelj": "Papirnati Zmaj d.d.",
+  "postavke": [
+   {
+    "artikel": "Zvezek A4 črte",
+    "kolicina": 16.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa bela",
+    "kolicina": 24.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster moder",
+    "kolicina": 46.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C6",
+    "kolicina": 8.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta DL",
+    "kolicina": 3.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa črna",
+    "kolicina": 30.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 karo",
+    "kolicina": 5.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa modra",
+    "kolicina": 4.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster črn",
+    "kolicina": 46.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 brez",
+    "kolicina": 36.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster vijoličen",
+    "kolicina": 9.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik H",
+    "kolicina": 49.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta B5",
+    "kolicina": 28.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster siv",
+    "kolicina": 26.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rumena",
+    "kolicina": 20.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta A4",
+    "kolicina": 15.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C5",
+    "kolicina": 21.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 črte",
+    "kolicina": 33.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 2H",
+    "kolicina": 35.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rjav",
+    "kolicina": 40.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster oranžen",
+    "kolicina": 24.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rdeč",
+    "kolicina": 32.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 karo",
+    "kolicina": 26.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rdeča",
+    "kolicina": 3.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 2B",
+    "kolicina": 19.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster zelen",
+    "kolicina": 6.0,
+    "enota": "kos",
+    "cena": null
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h16_barve.eml/h16_barve.pdf": {
+  "stevilka": "66652",
+  "datum": "2026-09-24",
+  "dobavitelj": "Domišljijske Barve d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Barva bela 10 l",
+    "kolicina": 35.0,
+    "enota": "kos",
+    "cena": 117.2
+   },
+   {
+    "artikel": "Lak mat",
+    "kolicina": 32.9,
+    "enota": "l",
+    "cena": 39.79
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h17_kmetija.eml/h17_kmetija.pdf": {
+  "stevilka": "K-71/2026",
+  "datum": null,
+  "dobavitelj": "Neobstoječa Kmetija Škrjanec",
+  "postavke": [
+   {
+    "artikel": "Jajca M 10/1",
+    "kolicina": 27.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Korenje",
+    "kolicina": 1.7,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Čebula rdeča",
+    "kolicina": 8.1,
+    "enota": "kg",
+    "cena": null
+   },
+   {
+    "artikel": "Med cvetlični 900 g",
+    "kolicina": 40.0,
+    "enota": "kos",
+    "cena": null
+   }
+  ],
+  "napaka": "datum",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h18_polica.eml/h18_polica.pdf": {
+  "stevilka": "PP2611.228",
+  "datum": "2026-11-07",
+  "dobavitelj": "Prazna Polica d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Robni trak",
+    "kolicina": 29.7,
+    "enota": "m",
+    "cena": 95.38
+   },
+   {
+    "artikel": "Polica hrast 80x20",
+    "kolicina": 10.0,
+    "enota": "kos",
+    "cena": 56.83
+   },
+   {
+    "artikel": "Plošča iverna 18",
+    "kolicina": 20.4,
+    "enota": "m2",
+    "cena": 28.78
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h19_servis.eml/h19_servis.pdf": {
+  "stevilka": "2026/731/D",
+  "datum": "2026-10-19",
+  "dobavitelj": "Fiktivni Servis Žagar s.p.",
+  "postavke": [
+   {
+    "artikel": "Delo mehanika",
+    "kolicina": 24.0,
+    "enota": "ura",
+    "cena": 113.38
+   },
+   {
+    "artikel": "Zavorne ploščice",
+    "kolicina": 16.0,
+    "enota": "komplet",
+    "cena": 32.13
+   },
+   {
+    "artikel": "Olje 5W-30",
+    "kolicina": 2.2,
+    "enota": "l",
+    "cena": 65.4
+   },
+   {
+    "artikel": "Filter olja F-12",
+    "kolicina": 41.0,
+    "enota": "kos",
+    "cena": 94.77
+   },
+   {
+    "artikel": "Tesnilo 22x3",
+    "kolicina": 41.0,
+    "enota": "kos",
+    "cena": 88.02
+   }
+  ],
+  "napaka": "skupaj",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h20_zmaj.eml/h20_zmaj.pdf": {
+  "stevilka": "ZM-4490-B",
+  "datum": "2026-11-12",
+  "dobavitelj": "Papirnati Zmaj d.d.",
+  "postavke": [
+   {
+    "artikel": "Svinčnik 2H",
+    "kolicina": 14.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C6",
+    "kolicina": 8.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 2B",
+    "kolicina": 15.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rumena",
+    "kolicina": 47.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta B5",
+    "kolicina": 27.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rdeč",
+    "kolicina": 23.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa modra",
+    "kolicina": 12.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 brez",
+    "kolicina": 29.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 4B",
+    "kolicina": 26.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa črna",
+    "kolicina": 13.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster moder",
+    "kolicina": 47.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster zelen",
+    "kolicina": 40.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa bela",
+    "kolicina": 11.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik H",
+    "kolicina": 48.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster siv",
+    "kolicina": 14.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta DL",
+    "kolicina": 25.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa zelena",
+    "kolicina": 33.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster vijoličen",
+    "kolicina": 25.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C5",
+    "kolicina": 17.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik HB",
+    "kolicina": 44.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rdeča",
+    "kolicina": 9.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster črn",
+    "kolicina": 6.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 karo",
+    "kolicina": 49.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster oranžen",
+    "kolicina": 39.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rjav",
+    "kolicina": 26.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 karo",
+    "kolicina": 39.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 brez",
+    "kolicina": 8.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 črte",
+    "kolicina": 26.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta A4",
+    "kolicina": 14.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 črte",
+    "kolicina": 16.0,
+    "enota": "kos",
+    "cena": null
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h21_barve.eml/h21_barve.pdf": {
+  "stevilka": "65924",
+  "datum": "2026-09-16",
+  "dobavitelj": "Domišljijske Barve d.o.o.",
+  "postavke": [
+   {
+    "artikel": "Čopič 50 mm",
+    "kolicina": 18.0,
+    "enota": "kos",
+    "cena": 54.81
+   },
+   {
+    "artikel": "Kit za les",
+    "kolicina": 22.9,
+    "enota": "kg",
+    "cena": 108.6
+   },
+   {
+    "artikel": "Lak mat",
+    "kolicina": 21.6,
+    "enota": "l",
+    "cena": 94.98
+   },
+   {
+    "artikel": "Razredčilo 0,5 l",
+    "kolicina": 1.0,
+    "enota": "kos",
+    "cena": 101.67
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h22_kmetija.eml/h22_kmetija.pdf": {
+  "stevilka": "K-54/2026",
+  "datum": "2026-09-21",
+  "dobavitelj": "Neobstoječa Kmetija Škrjanec",
+  "postavke": [
+   {
+    "artikel": "Jajca M 10/1",
+    "kolicina": 34.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Krompir pozni",
+    "kolicina": 24.9,
+    "enota": "kg",
+    "cena": null
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h23_polica.eml/h23_polica.pdf": {
+  "stevilka": "PP2610.183",
+  "datum": "2026-10-09",
+  "dobavitelj": null,
+  "postavke": [
+   {
+    "artikel": "Plošča iverna 18",
+    "kolicina": 8.2,
+    "enota": "m2",
+    "cena": 56.8
+   },
+   {
+    "artikel": "Nosilec kovinski",
+    "kolicina": 48.0,
+    "enota": "par",
+    "cena": 34.34
+   },
+   {
+    "artikel": "Robni trak",
+    "kolicina": 38.8,
+    "enota": "m",
+    "cena": 4.42
+   }
+  ],
+  "napaka": "dobavitelj",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ },
+ "h24_servis.eml/h24_servis.pdf": {
+  "stevilka": "2026/518/D",
+  "datum": "2026-10-28",
+  "dobavitelj": "Fiktivni Servis Žagar s.p.",
+  "postavke": [
+   {
+    "artikel": "Delo mehanika",
+    "kolicina": 18.2,
+    "enota": "ura",
+    "cena": 20.62
+   },
+   {
+    "artikel": "Olje 5W-30",
+    "kolicina": 11.5,
+    "enota": "l",
+    "cena": 96.01
+   },
+   {
+    "artikel": "Zavorne ploščice",
+    "kolicina": 26.0,
+    "enota": "komplet",
+    "cena": 41.36
+   },
+   {
+    "artikel": "Tesnilo 22x3",
+    "kolicina": 5.0,
+    "enota": "kos",
+    "cena": 41.05
+   },
+   {
+    "artikel": "Filter olja F-12",
+    "kolicina": 19.0,
+    "enota": "kos",
+    "cena": 85.42
+   }
+  ],
+  "napaka": null,
+  "pricakovan_status": "ok",
+  "ima_besedilo": true
+ },
+ "h25_zmaj.eml/h25_zmaj.pdf": {
+  "stevilka": "ZM-9471-B",
+  "datum": "2026-10-01",
+  "dobavitelj": "Papirnati Zmaj d.d.",
+  "postavke": [
+   {
+    "artikel": "Flomaster moder",
+    "kolicina": 29.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster rdeč",
+    "kolicina": null,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rumena",
+    "kolicina": 43.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 črte",
+    "kolicina": 24.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 karo",
+    "kolicina": 24.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 črte",
+    "kolicina": 37.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa črna",
+    "kolicina": 3.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik HB",
+    "kolicina": 20.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster črn",
+    "kolicina": 2.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa bela",
+    "kolicina": 23.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta DL",
+    "kolicina": 30.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster zelen",
+    "kolicina": 40.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta A4",
+    "kolicina": 33.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster oranžen",
+    "kolicina": 45.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta B5",
+    "kolicina": 14.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster siv",
+    "kolicina": 1.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A5 brez",
+    "kolicina": 3.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Kuverta C6",
+    "kolicina": 36.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik H",
+    "kolicina": 17.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa zelena",
+    "kolicina": 13.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Mapa rdeča",
+    "kolicina": 19.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 2B",
+    "kolicina": 42.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 4B",
+    "kolicina": 21.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Zvezek A4 karo",
+    "kolicina": 43.0,
+    "enota": "kos",
+    "cena": null
+   },
+   {
+    "artikel": "Svinčnik 2H",
+    "kolicina": 27.0,
+    "enota": "pak",
+    "cena": null
+   },
+   {
+    "artikel": "Flomaster vijoličen",
+    "kolicina": 11.0,
+    "enota": "kos",
+    "cena": null
+   }
+  ],
+  "napaka": "kolicina",
+  "pricakovan_status": "pregled",
+  "ima_besedilo": true
+ }
+}

@@ -164,9 +164,25 @@ def scanned(note):
     return buf.getvalue()
 
 
-def main(out, seed):
+def register_fonts():
     pdfmetrics.registerFont(TTFont("Arial", FONT_DIR / "arial.ttf"))
     pdfmetrics.registerFont(TTFont("ArialB", FONT_DIR / "arialbd.ttf"))
+
+
+def write_mail(out, name, sender, subject, pdf):
+    msg = EmailMessage()
+    msg["From"] = f"dobava@{sender}.example"
+    msg["To"] = "prevzem@kupec.example"
+    msg["Subject"] = subject
+    msg["Message-ID"] = f"<{name}@inboxsumm.example>"
+    msg.set_content("V priponki je dobavnica.\n")
+    msg.add_attachment(pdf, maintype="application", subtype="pdf", filename=f"{name}.pdf")
+    msg.set_boundary(f"=={name}==")  # fixed, so the files are reproducible
+    (out / f"{name}.eml").write_bytes(msg.as_bytes())
+
+
+def main(out, seed):
+    register_fonts()
     out.mkdir(parents=True, exist_ok=True)
     rnd = random.Random(seed)
     truth = {}
@@ -183,15 +199,7 @@ def main(out, seed):
         for field in hide:
             note[field] = None
         name = f"{i + 1:02d}_{s['mail']}"
-        msg = EmailMessage()
-        msg["From"] = f"dobava@{s['mail']}.example"
-        msg["To"] = "prevzem@kupec.example"
-        msg["Subject"] = "Delivery note" if s["layout"] == "english" else "Dobavnica"
-        msg["Message-ID"] = f"<{name}@inboxsumm.example>"
-        msg.set_content("V priponki je dobavnica.\n")
-        msg.add_attachment(pdf, maintype="application", subtype="pdf", filename=f"{name}.pdf")
-        msg.set_boundary(f"=={name}==")  # fixed, so the files are reproducible
-        (out / f"{name}.eml").write_bytes(msg.as_bytes())
+        write_mail(out, name, s["mail"], "Delivery note" if s["layout"] == "english" else "Dobavnica", pdf)
         truth[f"{name}.eml/{name}.pdf"] = {**note, "pricakovan_status": expected,
                                            "ima_besedilo": i != 27}
     (out / "truth.json").write_text(json.dumps(truth, ensure_ascii=False, indent=1), encoding="utf-8")
