@@ -1,7 +1,7 @@
 """The whole path: email folder -> PDF text -> model -> checks -> database."""
 
 from . import db
-from .extract import BadAnswer, extract
+from .extract import BadAnswer
 from .mail import pdf_attachments
 from .pdftext import extract_text
 from .validate import review
@@ -9,7 +9,7 @@ from .validate import review
 EMPTY = {"stevilka": None, "datum": None, "dobavitelj": None, "postavke": []}
 
 
-def run(con, folder, company=None, extract_fn=extract):
+def run(con, folder, extract_fn, company=None):
     """Process every new PDF and yield (source, status, reasons)."""
     for source, pdf in pdf_attachments(folder):
         if db.source_seen(con, source):

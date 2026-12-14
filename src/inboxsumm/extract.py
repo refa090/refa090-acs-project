@@ -5,7 +5,6 @@ import re
 import urllib.error
 import urllib.request
 
-MODEL = "qwen3:8b-q4_K_M"
 URL = "http://127.0.0.1:11434"
 
 
@@ -80,7 +79,12 @@ def _request(path, body=None, timeout=1800):
         raise ModelUnavailable(f"Ollama at {URL} failed: {e}") from e
 
 
-def extract(text, company=None, model=MODEL):
+def installed_models():
+    """Tags of the models that Ollama has on this computer."""
+    return {m["name"] for m in _request("/api/tags", timeout=10)["models"]}
+
+
+def extract(text, company, model):
     buyer = f"\nThe buyer is {company}. It is never the dobavitelj." if company else ""
     text = re.sub(r"\n\s*\n+", "\n\n", text)
     reply = _request("/api/chat", {

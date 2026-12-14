@@ -1,11 +1,11 @@
-"""Command line: python -m inboxsumm run|list|review"""
+"""Command line: python -m inboxsumm run|list|review|model"""
 
 import argparse
 import sys
 from functools import partial
 
-from . import db
-from .extract import MODEL, ModelUnavailable, extract
+from . import choice, db
+from .extract import ModelUnavailable, extract
 from .pipeline import run
 
 
@@ -17,17 +17,28 @@ def main():
     run_cmd = sub.add_parser("run", help="process new emails")
     run_cmd.add_argument("folder")
     run_cmd.add_argument("--company", help="our own company name, so it is never taken as the supplier")
-    run_cmd.add_argument("--model", default=MODEL, help="pinned Ollama model tag (default: %(default)s)")
+    run_cmd.add_argument("--model", help="8b, 27b or an Ollama tag, for this run only")
     sub.add_parser("list", help="show accepted notes")
     sub.add_parser("review", help="show notes that need a person")
+    model_cmd = sub.add_parser("model", help="show or pick the model for all next runs")
+    model_cmd.add_argument("name", nargs="?", help="8b, 27b or an Ollama tag")
     args = ap.parse_args()
+
+    if args.cmd == "model":
+        try:
+            print("Model:", choice.pick(args.name) if args.name else choice.current())
+        except (ValueError, ModelUnavailable) as e:
+            sys.exit(f"Napaka: {e}")
+        return
+
     con = db.connect(args.db)
 
     if args.cmd == "run":
         counts = {}
+        model = choice.full_tag(args.model) if args.model else choice.current()
+        print("Model:", model)
         try:
-            for source, status, reasons in run(con, args.folder, args.company,
-                                               partial(extract, model=args.model)):
+            for source, status, reasons in run(con, args.folder, partial(extract, model=model), args.company):
                 counts[status] = counts.get(status, 0) + 1
                 print(f"{status:<10} {source}" + (f"  ({'; '.join(reasons)})" if reasons else ""))
         except ModelUnavailable as e:
