@@ -49,7 +49,9 @@ the label directly from the page in code does the same job without trusting the 
 
 ### Larger model
 
-**Prompt:** "try qwen3.8 27b". The student chose the model. Both models were run
+**Prompts:** "try qwen3.8 27b"; "I will use both"; "write a report comparing how the
+two work, and let the app use the one I pick". The student chose the model and
+decided against switching models automatically. Both models were run
 on the same 55 notes; the 8B run gave exactly the earlier result again.
 
 **Reviewed by the student:** not yet. Fill in what you read, what you changed

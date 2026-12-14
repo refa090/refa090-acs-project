@@ -50,6 +50,16 @@ $env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe -m inboxsumm review              # notes that need a person, with reasons
 ```
 
+Pick the model. The app remembers it and never switches on its own:
+
+```powershell
+ollama pull qwen3.8:27b-mtp-q4_K_M                          # once, 17 GB
+.\.venv\Scripts\python.exe -m inboxsumm model 27b           # or 8b, the default
+.\.venv\Scripts\python.exe -m inboxsumm model               # show the current one
+```
+
+`run ... --model 8b` or `--model 27b` changes it for one run only.
+
 `--company` is our own name, so the app never takes the buyer for the supplier.
 A second `run` skips what is already stored. The database is `data/inboxsumm.db`.
 
@@ -87,7 +97,7 @@ The same 55 notes, code and checks, 14 Dec 2026, RTX 5070 Ti with 16 GB:
 | Time for 55 notes, with loading | 178 s | 639 s |
 | Where it runs | GPU only | 76 % GPU, 24 % CPU |
 
-Pick a model with `run ... --model qwen3.8:27b-mtp-q4_K_M` (17 GB download).
+Details (in Slovenian): `docs/PRIMERJAVA_MODELOV.md`.
 
 **Limits of these numbers:**
 
